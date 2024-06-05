@@ -1,0 +1,40 @@
+Removed Pin From Net: NetName=VDDA/2 Pin=JP2-2
+Removed Pin From Net: NetName=ADC_TEMP Pin=JP2-6
+Removed Pin From Net: NetName=VDDA Pin=JP2-8
+Removed Pin From Net: NetName=ADC_VIN Pin=JP2-10
+Removed Pin From Net: NetName=ADC_IA Pin=JP2-12
+Removed Pin From Net: NetName=ADC_IB Pin=JP2-14
+Removed Pin From Net: NetName=ADC_IC Pin=JP2-16
+Removed Pin From Net: NetName=PGND Pin=NT1-1
+Removed Member From Class: ClassName=Power Member=C24
+Removed Member From Class: ClassName=Power Member=NT1
+Added Pin To Net: NetName=PGND Pin=C21-1
+Added Pin To Net: NetName=PGND Pin=C22-1
+Added Pin To Net: NetName=PGND Pin=C27-1
+Added Pin To Net: NetName=PGND Pin=C28-1
+Added Pin To Net: NetName=PGND Pin=C29-1
+Added Pin To Net: NetName=PGND Pin=E1-2
+Added Pin To Net: NetName=ADC_TEMP Pin=JP2-2
+Added Pin To Net: NetName=ADC_VIN Pin=JP2-4
+Added Pin To Net: NetName=ADC_IA Pin=JP2-6
+Added Pin To Net: NetName=ADC_IB Pin=JP2-8
+Added Pin To Net: NetName=ADC_IC Pin=JP2-10
+Added Pin To Net: NetName=VDDA/2 Pin=JP2-12
+Added Pin To Net: NetName=VDDA Pin=JP2-14
+Added Pin To Net: NetName=PGND Pin=JP2-16
+Added Pin To Net: NetName=PGND Pin=R11-2
+Added Pin To Net: NetName=PGND Pin=R24-1
+Added Pin To Net: NetName=PGND Pin=U3-2
+Added Pin To Net: NetName=PGND Pin=U4-2
+Added Pin To Net: NetName=PGND Pin=U6-2
+Added Pin To Net: NetName=PGND Pin=U7-2
+Added Pin To Net: NetName=PGND Pin=U8-2
+Added Member To Class: ClassName=Power Member=Component C14 10uF/100V
+Added Member To Class: ClassName=Power Member=Component C15 10uF/25V
+Added Member To Class: ClassName=Power Member=Component C17 100nF/100V
+Added Member To Class: ClassName=Power Member=Component C18 3.3nF
+Added Member To Class: ClassName=Power Member=Component C19 2.2uF/100V
+Added Member To Class: ClassName=Power Member=Component C21 1uF/10V
+Added Member To Class: ClassName=Driver Member=Component C23 10uF/25V
+Added Member To Class: ClassName=Driver Member=Component C25 10uF/25V
+Added Member To Class: ClassName=Driver Member=Component C27 100nF/50V

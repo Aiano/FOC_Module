@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=VDDA/2 Pin=JP2-2
+Removed Pin From Net: NetName=PGND Pin=JP2-18
+Removed Pin From Net: NetName=PGND Pin=JP2-20
+Change Component Footprint: Designator=JP1 Old Footprint=HDR2.54-LI-2x10P New Footprint=HDR2.0-LI-2x10P
+Change Component Footprint: Designator=JP2 Old Footprint=HDR2.54-LI-2x10P New Footprint=HDR2.0-LI-2x10P
+Added Pin To Net: NetName=PGND Pin=JP2-2
+Added Pin To Net: NetName=PGND Pin=JP2-4
+Added Pin To Net: NetName=PGND Pin=JP2-6
+Added Pin To Net: NetName=VDDA/2 Pin=JP2-18
+Change Net Name : Old Net Name=VDDA New Net Name=ADC_TEMP
+Added Pin To Net: NetName=VDDA Pin=JP2-20
+Added Net: Name=VDDA

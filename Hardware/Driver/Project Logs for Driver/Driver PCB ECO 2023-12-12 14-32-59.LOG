@@ -1,0 +1,2 @@
+Change Component Footprint: Designator=C27 Old Footprint=CAPACITOR_0805_SMD New Footprint=Capacitor_0603_SMD
+Change Component Comment : Designator=C27 Old Comment=22uF/16V New Comment=10uF/16V

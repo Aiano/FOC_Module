@@ -1,0 +1,20 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: Controller.PcbDoc   2024/1/24  16:39:27
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : Controller-RoundHoles.TXT
+ASCII SlotHoles File : Controller-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.3mm (12mil)                                             Round             153       PTH        346.31mm (13.63inch)
+T2      0.7mm (28mil)                                             Slot              2         PTH        20.27mm (0.80inch)
+T3      0.8mm (31mil)                                             Round             40        PTH        119.61mm (4.71inch)
+T4      0.8mm (31mil)                                             Slot              2         PTH        19.64mm (0.77inch)
+T5      2.05mm (81mil)                                            Round             4         PTH        92.00mm (3.62inch)
+T6      0.75mm (30mil)                                            Round             2         NPTH       5.78mm (0.23inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              203
+
+Total Processing Time (hh:mm:ss) : 00:00:00

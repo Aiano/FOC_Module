@@ -1,0 +1,2 @@
+Added Pin To Net: NetName=ADC_TEMP Pin=U1-10
+Added Pin To Net: NetName=ADC_VIN Pin=U1-11

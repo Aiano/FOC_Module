@@ -1,0 +1,8 @@
+Added Component: Designator=JP9(A1257WR-S-XP-6Pin)
+Added Pin To Net: NetName=5V Pin=JP9-1
+Added Pin To Net: NetName=SPI_SCK Pin=JP9-2
+Added Pin To Net: NetName=SPI_MISO Pin=JP9-3
+Added Pin To Net: NetName=SPI_MOSI Pin=JP9-4
+Added Pin To Net: NetName=SPI_CS Pin=JP9-5
+Added Pin To Net: NetName=PGND Pin=JP9-6
+Added Member To Class: ClassName=Controller Member=Component JP9 GH1.25-6Pin

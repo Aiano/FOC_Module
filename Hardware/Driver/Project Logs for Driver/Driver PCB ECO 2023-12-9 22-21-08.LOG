@@ -1,0 +1,158 @@
+Removed Pin From Net: NetName=PGND Pin=C19-1
+Removed Pin From Net: NetName=VIN_LINK Pin=C19-2
+Removed Pin From Net: NetName=VIN_LINK Pin=C20-2
+Removed Pin From Net: NetName=VIN_LINK Pin=C21-2
+Removed Pin From Net: NetName=5V Pin=C23-1
+Removed Pin From Net: NetName=PGND Pin=C23-2
+Removed Pin From Net: NetName=5V Pin=C24-1
+Removed Pin From Net: NetName=VIN_LINK Pin=C26-1
+Removed Pin From Net: NetName=PGND Pin=C26-2
+Removed Pin From Net: NetName=VIN_LINK Pin=C27-1
+Removed Pin From Net: NetName=PGND Pin=C27-2
+Removed Pin From Net: NetName=12V Pin=C28-1
+Removed Pin From Net: NetName=PGND Pin=C28-2
+Removed Pin From Net: NetName=5V Pin=L1-2
+Removed Pin From Net: NetName=12V Pin=R2-2
+Removed Pin From Net: NetName=5V Pin=R4-2
+Removed Pin From Net: NetName=PGND Pin=R7-1
+Removed Pin From Net: NetName=PGND Pin=U2-1
+Removed Pin From Net: NetName=VIN_LINK Pin=U2-2
+Removed Pin From Net: NetName=VIN_LINK Pin=U2-3
+Removed Pin From Net: NetName=VIN_LINK Pin=U3-3
+Removed Pin From Net: NetName=PGND Pin=U3-8
+Removed Pin From Net: NetName=PGND Pin=U3-9
+Removed Member From Class: ClassName=Power Member=C26
+Removed Member From Class: ClassName=Power Member=C27
+Removed Member From Class: ClassName=Power Member=C28
+Removed Member From Class: ClassName=Power Member=C29
+Removed Member From Class: ClassName=Power Member=C30
+Removed Member From Class: ClassName=Power Member=C31
+Removed Member From Class: ClassName=Power Member=C32
+Removed Member From Class: ClassName=Power Member=L2
+Change Component Footprint: Designator=C18 Old Footprint=C 0402_L New Footprint=Capacitor_0603_SMD
+Change Component Footprint: Designator=C21 Old Footprint=C 0805_L New Footprint=Capacitor_0402_SMD
+Change Component Footprint: Designator=C27 Old Footprint=C 0805_L New Footprint=Capacitor_0603_SMD
+Change Component Footprint: Designator=C29 Old Footprint=C 1206_L New Footprint=Capacitor_0603_SMD
+Change Component Footprint: Designator=C20 Old Footprint=C 1210_L New Footprint=Capacitor_0603_SMD
+Change Component Footprint: Designator=C25 Old Footprint=C 1210_L New Footprint=Capacitor_1206_SMD
+Change Component Footprint: Designator=U3 Old Footprint=ESOP8_L New Footprint=FP-DDC0006A-MFG
+Change Component Footprint: Designator=U2 Old Footprint=ESOP8_L New Footprint=SIL0008D_V
+Change Component Footprint: Designator=L2 Old Footprint=L-SMD-0650 New Footprint=Molded_Inductor_0530
+Change Component Footprint: Designator=R2 Old Footprint=R 0402_L New Footprint=Resistor_0402_SMD
+Change Component Footprint: Designator=R3 Old Footprint=R 0402_L New Footprint=Resistor_0402_SMD
+Change Component Footprint: Designator=R5 Old Footprint=R 0402_L New Footprint=Resistor_0402_SMD
+Change Component Footprint: Designator=R6 Old Footprint=R 0402_L New Footprint=Resistor_0402_SMD
+Change Component Footprint: Designator=D4 Old Footprint=SOD-123F New Footprint=SOD-123FL
+Change Component Comment : Designator=C20 Old Comment=2.2uF/100V New Comment=22uF/10V
+Change Component Comment : Designator=R5 Old Comment=2k New Comment=120k
+Change Component Comment : Designator=C29 Old Comment=22uF/25V New Comment=10uF/16V
+Change Component Comment : Designator=R3 Old Comment=30k New Comment=10k
+Change Component Comment : Designator=C21 Old Comment=100nF/100V New Comment=3.3nF
+Change Component Comment : Designator=C18 Old Comment=150pF/50V New Comment=10uF/25V
+Change Component Comment : Designator=R2 Old Comment=270k New Comment=100k
+Change Component Comment : Designator=R6 Old Comment=510k New Comment=105k
+Change Component Comment : Designator=D4 Old Comment=DSK36 New Comment=DSK110
+Change Component Comment : Designator=U2 Old Comment=SCT2A10A New Comment=TPS82130SILT
+Change Component Comment : Designator=U3 Old Comment=SCT2A25 New Comment=LV2862XLVDDCR
+Change Component Designator: OldDesignator=C25 NewDesignator=C22
+Change Component Designator: OldDesignator=C27 NewDesignator=C19
+Change Component Designator: OldDesignator=C29 NewDesignator=C23
+Change Component Designator: OldDesignator=C31 NewDesignator=C24
+Change Component Designator: OldDesignator=C32 NewDesignator=C25
+Change Component Designator: OldDesignator=C33 NewDesignator=C26
+Change Component Designator: OldDesignator=C34 NewDesignator=C27
+Change Component Designator: OldDesignator=C35 NewDesignator=C28
+Change Component Designator: OldDesignator=C36 NewDesignator=C29
+Change Component Designator: OldDesignator=C37 NewDesignator=C30
+Change Component Designator: OldDesignator=C38 NewDesignator=C31
+Change Component Designator: OldDesignator=C39 NewDesignator=C32
+Change Component Designator: OldDesignator=L2 NewDesignator=L1
+Change Component Designator: OldDesignator=R2 NewDesignator=R4
+Change Component Designator: OldDesignator=R3 NewDesignator=R7
+Change Component Designator: OldDesignator=R9 NewDesignator=R10
+Change Component Designator: OldDesignator=R10 NewDesignator=R9
+Change Managed Component Library Link : Designator=U2 Old VaultGUID= New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID= New ItemGUID=1AD64A1E-6FD6-489B-9DA0-C37D94552764 Old RevisionGUID= New RevisionGUID=25D30291-4C86-4D77-A38F-5B594E8647F5
+Change Managed Component Library Link : Designator=U3 Old VaultGUID= New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID= New ItemGUID=23699BE8-CEA4-40A0-9946-D4E8CC630425 Old RevisionGUID= New RevisionGUID=12E0755E-D9ED-43A1-ABA9-68D31AD195DF
+Change component parameters: Designator = "L2" ("L1"); Footprint = "L-SMD-0650"; UniqueID = "\YRKUMNAP" ("\YRKUMNAP")
+Change component parameters (AddParameter): Name = "BOM名称"; Value = "功率电感"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U2" ("U2"); Footprint = "ESOP8_L"; UniqueID = "\WOHRRQOI" ("\WOHRRQOI")
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "SMD/SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet URL"; Value = "http://www.ti.com/lit/ds/symlink/tps82130.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Version"; Value = "Rev. C, 01/2017"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.06inch"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "LeadFree"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "0.12inch"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer URL"; Value = "http://www.ti.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Input Voltage"; Value = "17V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "125degC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Output Current"; Value = "3A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Output Voltage"; Value = "5V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Input Voltage"; Value = "3V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-40degC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Output Voltage"; Value = "900mV"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "SurfaceMount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "SurfaceMount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Outputs"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Pins"; Value = "8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Current"; Value = "3A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Voltage"; Value = "5V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Description"; Value = "8-Pin Single In-line Package, Body 3 x 2.8 mm, Pitch 0.65 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Reference"; Value = "SIL0008D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "CutTape"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Quiescent Current"; Value = "20uA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "NoSVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHSCompliant"; Value = "True"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Switching Frequency"; Value = "2MHz"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Output 1"; Value = "5V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Width"; Value = "0.11inch"; VariantName = "[No Variations]"
+Added Component: Designator=R2(Resistor_0402_SMD)
+Add component (AddParameter): Name = "BOM名称"; Value = "贴片电阻"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Added Component: Designator=R3(Resistor_0402_SMD)
+Added Pin To Net: NetName=PGND Pin=C18-2
+Added Pin To Net: NetName=5V Pin=C20-2
+Added Pin To Net: NetName=5V Pin=R2-2
+Added Pin To Net: NetName=5V Pin=R3-2
+Added Pin To Net: NetName=VIN_LINK Pin=R4-2
+Added Pin To Net: NetName=12V Pin=R5-2
+Added Pin To Net: NetName=12V Pin=U2-1
+Added Pin To Net: NetName=12V Pin=U2-2
+Added Pin To Net: NetName=PGND Pin=U2-3
+Added Pin To Net: NetName=5V Pin=U2-4
+Added Pin To Net: NetName=5V Pin=U2-5
+Added Pin To Net: NetName=PGND Pin=U3-2
+Added Pin To Net: NetName=VIN_LINK Pin=U3-5
+Change Net Name : Old Net Name=12V New Net Name=10V
+Change Net Name : Old Net Name=NetC32_2 New Net Name=NetC25_2
+Change Net Name : Old Net Name=NetC33_2 New Net Name=NetC26_2
+Change Net Name : Old Net Name=NetC34_2 New Net Name=NetC27_2
+Change Net Name : Old Net Name=NetC35_2 New Net Name=NetC28_2
+Added Pin To Net: NetName=NetC19_1 Pin=C19-1
+Added Pin To Net: NetName=NetC19_1 Pin=U3-1
+Added Net: Name=NetC19_1
+Added Pin To Net: NetName=NetC19_2 Pin=C19-2
+Added Pin To Net: NetName=NetC19_2 Pin=D4-2
+Added Pin To Net: NetName=NetC19_2 Pin=L1-1
+Added Pin To Net: NetName=NetC19_2 Pin=U3-6
+Added Net: Name=NetC19_2
+Added Pin To Net: NetName=NetC21_2 Pin=C21-2
+Added Pin To Net: NetName=NetC21_2 Pin=U2-8
+Added Net: Name=NetC21_2
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=U2-7
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=R6-2
+Added Pin To Net: NetName=NetR3_1 Pin=U2-6
+Added Net: Name=NetR3_1
+Added Pin To Net: NetName=NetR4_1 Pin=R4-1
+Added Pin To Net: NetName=NetR4_1 Pin=U3-4
+Added Net: Name=NetR4_1
+Added Pin To Net: NetName=NetR5_1 Pin=R5-1
+Added Pin To Net: NetName=NetR5_1 Pin=R7-1
+Added Pin To Net: NetName=NetR5_1 Pin=U3-3
+Added Net: Name=NetR5_1

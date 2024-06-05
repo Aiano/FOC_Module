@@ -1,0 +1,17 @@
+Removed Member From Class: ClassName=Driver Member=C17
+Removed Member From Class: ClassName=Driver Member=C19
+Change Component Comment : Designator=C17 Old Comment=10uF/16V New Comment=10uF/25V
+Change Component Comment : Designator=C23 Old Comment=10uF/16V New Comment=10uF/25V
+Added Member To Class: ClassName=Power Member=Component C12 10uF/25V
+Added Member To Class: ClassName=Power Member=Component C13 22uF/10V
+Added Member To Class: ClassName=Power Member=Component C14 100nF/100V
+Added Member To Class: ClassName=Power Member=Component C17 10uF/25V
+Added Member To Class: ClassName=Power Member=Component C18 1uF/10V
+Added Member To Class: ClassName=Power Member=Component C19 100nF/50V
+Added Member To Class: ClassName=Driver Member=Component C20 10uF/25V
+Added Member To Class: ClassName=Driver Member=Component C22 10uF/25V
+Added Member To Class: ClassName=Driver Member=Component C24 100nF/50V
+Added Member To Class: ClassName=Driver Member=Component C26 100nF/50V
+Added Member To Class: ClassName=Driver Member=Component D7 B16WS
+Added Member To Class: ClassName=Driver Member=Component NT3 Net Tie
+Added Member To Class: ClassName=Driver Member=Component NT5 Net Tie

@@ -1,0 +1,20 @@
+Added Component: Designator=JP8(A1257WR-S-XP-4Pin)
+Added Pin To Net: NetName=5V Pin=JP8-1
+Added Pin To Net: NetName=PGND Pin=JP8-4
+Add Pin To Net: Unknown Pin: Pin JP9-1
+Add Pin To Net: Unknown Pin: Pin JP9-6
+Added Pin To Net: NetName=I2C_SCL Pin=JP8-2
+Added Pin To Net: NetName=I2C_SCL Pin=U1-58
+Added Net: Name=I2C_SCL
+Added Pin To Net: NetName=I2C_SDA Pin=JP8-3
+Added Pin To Net: NetName=I2C_SDA Pin=U1-59
+Added Net: Name=I2C_SDA
+Added Net: Name=SPI_CS
+Added Pin To Net: NetName=SPI_MISO Pin=U1-56
+Added Net: Name=SPI_MISO
+Added Pin To Net: NetName=SPI_MOSI Pin=U1-23
+Added Net: Name=SPI_MOSI
+Added Pin To Net: NetName=SPI_SCK Pin=U1-55
+Added Net: Name=SPI_SCK
+Added Member To Class: ClassName=Controller Member=Component JP8 GH1.25-4Pin
+Add Class Member: Failed to add class member : Component JP9 GH1.25-6Pin

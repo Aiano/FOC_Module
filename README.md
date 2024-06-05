@@ -1,10 +1,9 @@
 # FOC模块
 
-## 硬件
+## 项目简介
 
-> [低侧电流检测 | Arduino-FOC (simplefoc.com)](https://docs.simplefoc.com/docs_chinese/low_side_current_sense)
+<img src="Pictures/1.jpg" style="zoom: 33%;" />
 
-- 三相栅极驱动器：FD6228T
-- MCU：STM32F
-- nMOSFET：
-- 电流采样：
+<img src="Pictures/2.jpg" style="zoom: 45%;" />
+
+<img src="Pictures/3.jpg" style="zoom: 13%;" />

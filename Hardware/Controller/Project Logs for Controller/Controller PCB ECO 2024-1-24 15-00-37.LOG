@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=NetJP6_2 Pin=R9-1
+Removed Pin From Net: NetName=NetJP6_1 Pin=R9-2
+Removed Pin From Net: NetName=NetJP6_2 Pin=U4-6
+Removed Pin From Net: NetName=NetJP6_1 Pin=U4-7
+Added Pin To Net: NetName=NetJP6_1 Pin=R9-1
+Added Pin To Net: NetName=NetJP6_2 Pin=R9-2
+Added Pin To Net: NetName=NetJP6_1 Pin=U4-6
+Added Pin To Net: NetName=NetJP6_2 Pin=U4-7

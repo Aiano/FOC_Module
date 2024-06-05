@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=PGND Pin=D2-1
+Removed Pin From Net: NetName=PGND Pin=P3-1
+Removed Pin From Net: NetName=PGND Pin=Q2-D
+Added Pin To Net: NetName=PGND Pin=D3-1
+Added Pin To Net: NetName=PGND Pin=Q2-S
+Added Pin To Net: NetName=PGND Pin=Q2-S
+Added Pin To Net: NetName=PGND Pin=Q2-S
+Added Pin To Net: NetName=PGND Pin=R3-1
+Added Pin To Net: NetName=GND Pin=D2-1
+Added Pin To Net: NetName=GND Pin=P3-1
+Added Pin To Net: NetName=GND Pin=Q2-D
+Added Net: Name=GND

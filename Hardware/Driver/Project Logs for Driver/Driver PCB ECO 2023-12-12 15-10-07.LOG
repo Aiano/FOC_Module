@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=PGND Pin=C12-1
+Removed Pin From Net: NetName=VIN_LINK Pin=C12-2
+Removed Pin From Net: NetName=PGND Pin=C13-1
+Removed Pin From Net: NetName=VIN_LINK Pin=C13-2
+Removed Pin From Net: NetName=PGND Pin=C14-1
+Removed Pin From Net: NetName=VIN_LINK Pin=C14-2
+Removed Pin From Net: NetName=PGND Pin=C15-1
+Removed Pin From Net: NetName=VIN_LINK Pin=C15-2
+Removed Member From Class: ClassName=Power Member=C12
+Removed Member From Class: ClassName=Power Member=C13
+Removed Member From Class: ClassName=Power Member=C14
+Removed Member From Class: ClassName=Power Member=C15

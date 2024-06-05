@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=IA_P Pin=U6-3
+Removed Pin From Net: NetName=IA_N Pin=U6-4
+Removed Pin From Net: NetName=IB_P Pin=U7-3
+Removed Pin From Net: NetName=IB_N Pin=U7-4
+Removed Pin From Net: NetName=IC_P Pin=U8-3
+Removed Pin From Net: NetName=IC_N Pin=U8-4
+Added Pin To Net: NetName=IA_N Pin=U6-3
+Added Pin To Net: NetName=IA_P Pin=U6-4
+Added Pin To Net: NetName=IB_N Pin=U7-3
+Added Pin To Net: NetName=IB_P Pin=U7-4
+Added Pin To Net: NetName=IC_N Pin=U8-3
+Added Pin To Net: NetName=IC_P Pin=U8-4

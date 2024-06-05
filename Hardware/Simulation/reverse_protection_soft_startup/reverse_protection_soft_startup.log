@@ -1,0 +1,21 @@
+Circuit: * D:\Projects\FOCModule\Hardware\Simulation\reverse_protection_soft_startup\reverse_protection_soft_startup.asc
+
+.OP point found by inspection.
+
+Date: Sun Dec 10 17:43:49 2023
+Total elapsed time: 0.086 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 2758
+traniter = 2758
+tranpoints = 1203
+accept = 1168
+rejected = 35
+matrix size = 16
+fillins = 12
+solver = Normal
+Matrix Compiler1: 1.62 KB object code size  0.2/0.1/[0.1]
+Matrix Compiler2: 1.54 KB object code size  0.1/0.2/[0.1]
+

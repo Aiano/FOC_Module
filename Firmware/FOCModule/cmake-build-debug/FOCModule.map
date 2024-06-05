@@ -2403,7 +2403,7 @@ LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1
                 0x08000000                g_pfnVectors
                 0x08000188                . = ALIGN (0x4)
 
-.text           0x080001c0    0x12500
+.text           0x080001c0    0x12510
                 0x080001c0                . = ALIGN (0x4)
  *(.text)
  .text          0x080001c0       0x40 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
@@ -3219,808 +3219,808 @@ LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1
                 0x080083dc       0x88 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
                 0x080083dc                FOC_position_loop
  .text.FOC_main_loop
-                0x08008464      0x154 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
+                0x08008464      0x164 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
                 0x08008464                FOC_main_loop
  .text.voltage_mode_read_current
-                0x080085b8       0x68 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
-                0x080085b8                voltage_mode_read_current
+                0x080085c8       0x68 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
+                0x080085c8                voltage_mode_read_current
  .text.FOC_current_callback
-                0x08008620       0x2c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
-                0x08008620                FOC_current_callback
+                0x08008630       0x2c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
+                0x08008630                FOC_current_callback
  .text.FOC_cs_init
-                0x0800864c       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
-                0x0800864c                FOC_cs_init
+                0x0800865c       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
+                0x0800865c                FOC_cs_init
  .text.HAL_ADCEx_InjectedConvCpltCallback
-                0x08008674       0x58 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
-                0x08008674                HAL_ADCEx_InjectedConvCpltCallback
+                0x08008684       0x58 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
+                0x08008684                HAL_ADCEx_InjectedConvCpltCallback
  .text.FOC_cs_read_current
-                0x080086cc       0xd0 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
-                0x080086cc                FOC_cs_read_current
+                0x080086dc       0xd0 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
+                0x080086dc                FOC_cs_read_current
  .text.FOC_encoder_read_raw_data
-                0x0800879c       0x18 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
-                0x0800879c                FOC_encoder_read_raw_data
+                0x080087ac       0x18 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
+                0x080087ac                FOC_encoder_read_raw_data
  .text.FOC_encoder_read_mechanical_angle
-                0x080087b4       0x30 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
-                0x080087b4                FOC_encoder_read_mechanical_angle
+                0x080087c4       0x30 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
+                0x080087c4                FOC_encoder_read_mechanical_angle
  .text.FOC_encoder_init
-                0x080087e4       0x20 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
-                0x080087e4                FOC_encoder_init
+                0x080087f4       0x20 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
+                0x080087f4                FOC_encoder_init
  .text.FOC_encoder_compute_electrical_angle
-                0x08008804       0x4c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
-                0x08008804                FOC_encoder_compute_electrical_angle
+                0x08008814       0x4c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
+                0x08008814                FOC_encoder_compute_electrical_angle
  .text.FOC_encoder_compute_velocity
-                0x08008850       0xac CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
-                0x08008850                FOC_encoder_compute_velocity
+                0x08008860       0xac CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
+                0x08008860                FOC_encoder_compute_velocity
  .text.FOC_scope_init
-                0x080088fc       0x1c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_scope.c.obj
-                0x080088fc                FOC_scope_init
+                0x0800890c       0x1c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_scope.c.obj
+                0x0800890c                FOC_scope_init
  .text.FOC_scope_probe
-                0x08008918       0x2c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_scope.c.obj
-                0x08008918                FOC_scope_probe
+                0x08008928       0x2c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_scope.c.obj
+                0x08008928                FOC_scope_probe
  .text.FOC_status_init
-                0x08008944       0x20 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_status.c.obj
-                0x08008944                FOC_status_init
+                0x08008954       0x20 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_status.c.obj
+                0x08008954                FOC_status_init
  .text.FOC_status_process
-                0x08008964       0x64 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_status.c.obj
-                0x08008964                FOC_status_process
+                0x08008974       0x64 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_status.c.obj
+                0x08008974                FOC_status_process
  .text.FOC_utility_init
-                0x080089c8       0x10 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
-                0x080089c8                FOC_utility_init
+                0x080089d8       0x10 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
+                0x080089d8                FOC_utility_init
  .text._checkRange
-                0x080089d8       0x20 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
-                0x080089d8                _checkRange
+                0x080089e8       0x20 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
+                0x080089e8                _checkRange
  .text._normalizeAngle
-                0x080089f8       0x24 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
-                0x080089f8                _normalizeAngle
+                0x08008a08       0x24 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
+                0x08008a08                _normalizeAngle
  .text._spanMicro
-                0x08008a1c       0x18 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
-                0x08008a1c                _spanMicro
+                0x08008a2c       0x18 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
+                0x08008a2c                _spanMicro
  .text._NTCTemp
-                0x08008a34       0x40 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
-                0x08008a34                _NTCTemp
+                0x08008a44       0x40 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
+                0x08008a44                _NTCTemp
  .text.USBD_CDC_EP0_RxReady
-                0x08008a74       0x40 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008a84       0x40 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
  .text.USBD_CDC_GetDeviceQualifierDescriptor
-                0x08008ab4        0xc CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
-                0x08008ab4                USBD_CDC_GetDeviceQualifierDescriptor
+                0x08008ac4        0xc CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008ac4                USBD_CDC_GetDeviceQualifierDescriptor
  .text.USBD_CDC_GetOtherSpeedCfgDesc
-                0x08008ac0       0x48 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008ad0       0x48 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
  .text.USBD_CDC_GetFSCfgDesc
-                0x08008b08       0x48 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008b18       0x48 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
  .text.USBD_CDC_GetHSCfgDesc
-                0x08008b50       0x48 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008b60       0x48 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
  .text.USBD_CDC_DataOut
-                0x08008b98       0x38 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008ba8       0x38 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
  .text.USBD_CDC_DataIn
-                0x08008bd0       0x7c CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008be0       0x7c CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
  .text.USBD_CDC_Setup
-                0x08008c4c      0x11a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008c5c      0x11a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
  .text.USBD_CDC_DeInit
-                0x08008d66       0x64 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008d76       0x64 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
  .text.USBD_CDC_Init
-                0x08008dca       0xee CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008dda       0xee CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
  .text.USBD_CDC_RegisterInterface
-                0x08008eb8       0x16 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
-                0x08008eb8                USBD_CDC_RegisterInterface
+                0x08008ec8       0x16 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008ec8                USBD_CDC_RegisterInterface
  .text.USBD_CDC_SetTxBuffer
-                0x08008ece       0x1c CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
-                0x08008ece                USBD_CDC_SetTxBuffer
+                0x08008ede       0x1c CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008ede                USBD_CDC_SetTxBuffer
  .text.USBD_CDC_SetRxBuffer
-                0x08008eea       0x18 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
-                0x08008eea                USBD_CDC_SetRxBuffer
+                0x08008efa       0x18 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008efa                USBD_CDC_SetRxBuffer
  .text.USBD_CDC_TransmitPacket
-                0x08008f02       0x3a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
-                0x08008f02                USBD_CDC_TransmitPacket
+                0x08008f12       0x3a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008f12                USBD_CDC_TransmitPacket
  .text.USBD_CDC_ReceivePacket
-                0x08008f3c       0x38 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
-                0x08008f3c                USBD_CDC_ReceivePacket
+                0x08008f4c       0x38 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x08008f4c                USBD_CDC_ReceivePacket
  .text.USBD_Init
-                0x08008f74       0x2e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08008f74                USBD_Init
+                0x08008f84       0x2e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08008f84                USBD_Init
  .text.USBD_RegisterClass
-                0x08008fa2       0x34 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08008fa2                USBD_RegisterClass
+                0x08008fb2       0x34 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08008fb2                USBD_RegisterClass
  .text.USBD_Start
-                0x08008fd6        0x8 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08008fd6                USBD_Start
+                0x08008fe6        0x8 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08008fe6                USBD_Start
  .text.USBD_SetClassConfig
-                0x08008fde       0x12 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08008fde                USBD_SetClassConfig
+                0x08008fee       0x12 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08008fee                USBD_SetClassConfig
  .text.USBD_ClrClassConfig
-                0x08008ff0       0x12 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08008ff0                USBD_ClrClassConfig
+                0x08009000       0x12 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009000                USBD_ClrClassConfig
  .text.USBD_LL_SetupStage
-                0x08009002       0x58 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009002                USBD_LL_SetupStage
+                0x08009012       0x58 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009012                USBD_LL_SetupStage
  .text.USBD_LL_Reset
-                0x0800905a       0x64 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x0800905a                USBD_LL_Reset
+                0x0800906a       0x64 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x0800906a                USBD_LL_Reset
  .text.USBD_LL_SetSpeed
-                0x080090be        0x6 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080090be                USBD_LL_SetSpeed
+                0x080090ce        0x6 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080090ce                USBD_LL_SetSpeed
  .text.USBD_LL_Suspend
-                0x080090c4       0x14 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080090c4                USBD_LL_Suspend
+                0x080090d4       0x14 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080090d4                USBD_LL_Suspend
  .text.USBD_LL_Resume
-                0x080090d8       0x1a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080090d8                USBD_LL_Resume
+                0x080090e8       0x1a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080090e8                USBD_LL_Resume
  .text.USBD_LL_SOF
-                0x080090f2       0x22 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x080090f2                USBD_LL_SOF
+                0x08009102       0x22 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009102                USBD_LL_SOF
  .text.USBD_LL_IsoINIncomplete
-                0x08009114       0x2e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009114                USBD_LL_IsoINIncomplete
+                0x08009124       0x2e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009124                USBD_LL_IsoINIncomplete
  .text.USBD_LL_IsoOUTIncomplete
-                0x08009142       0x2e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009142                USBD_LL_IsoOUTIncomplete
+                0x08009152       0x2e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009152                USBD_LL_IsoOUTIncomplete
  .text.USBD_LL_DevConnected
-                0x08009170        0x4 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009170                USBD_LL_DevConnected
+                0x08009180        0x4 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009180                USBD_LL_DevConnected
  .text.USBD_LL_DevDisconnected
-                0x08009174       0x20 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009174                USBD_LL_DevDisconnected
+                0x08009184       0x20 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009184                USBD_LL_DevDisconnected
  .text.USBD_CoreFindIF
-                0x08009194        0x4 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009194                USBD_CoreFindIF
+                0x080091a4        0x4 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080091a4                USBD_CoreFindIF
  .text.USBD_CoreFindEP
-                0x08009198        0x4 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009198                USBD_CoreFindEP
+                0x080091a8        0x4 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080091a8                USBD_CoreFindEP
  .text.USBD_LL_DataOutStage
-                0x0800919c       0xc6 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x0800919c                USBD_LL_DataOutStage
+                0x080091ac       0xc6 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x080091ac                USBD_LL_DataOutStage
  .text.USBD_LL_DataInStage
-                0x08009262       0xd6 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009262                USBD_LL_DataInStage
+                0x08009272       0xd6 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009272                USBD_LL_DataInStage
  .text.USBD_GetNextDesc
-                0x08009338        0xe CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009338                USBD_GetNextDesc
+                0x08009348        0xe CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009348                USBD_GetNextDesc
  .text.USBD_GetEpDesc
-                0x08009346       0x3e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
-                0x08009346                USBD_GetEpDesc
+                0x08009356       0x3e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+                0x08009356                USBD_GetEpDesc
  .text.USBD_GetLen
-                0x08009384       0x14 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08009394       0x14 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_ParseSetupRequest
-                0x08009398       0x28 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x08009398                USBD_ParseSetupRequest
+                0x080093a8       0x28 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080093a8                USBD_ParseSetupRequest
  .text.USBD_CtlError
-                0x080093c0       0x14 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x080093c0                USBD_CtlError
+                0x080093d0       0x14 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080093d0                USBD_CtlError
  .text.USBD_GetDescriptor
-                0x080093d4      0x18a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080093e4      0x18a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_SetAddress
-                0x0800955e       0x50 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- *fill*         0x080095ae        0x2 
+                0x0800956e       0x50 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ *fill*         0x080095be        0x2 
  .text.USBD_SetConfig
-                0x080095b0       0xcc CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080095c0       0xcc CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_GetConfig
-                0x0800967c       0x40 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x0800968c       0x40 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_GetStatus
-                0x080096bc       0x38 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080096cc       0x38 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_SetFeature
-                0x080096f4       0x2a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08009704       0x2a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_ClrFeature
-                0x0800971e       0x26 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x0800972e       0x26 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
  .text.USBD_StdDevReq
-                0x08009744       0x76 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x08009744                USBD_StdDevReq
+                0x08009754       0x76 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08009754                USBD_StdDevReq
  .text.USBD_StdItfReq
-                0x080097ba       0x84 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x080097ba                USBD_StdItfReq
+                0x080097ca       0x84 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x080097ca                USBD_StdItfReq
  .text.USBD_StdEPReq
-                0x0800983e      0x230 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x0800983e                USBD_StdEPReq
+                0x0800984e      0x230 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x0800984e                USBD_StdEPReq
  .text.USBD_GetString
-                0x08009a6e       0x3a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
-                0x08009a6e                USBD_GetString
+                0x08009a7e       0x3a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+                0x08009a7e                USBD_GetString
  .text.USBD_CtlSendData
-                0x08009aa8       0x1a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x08009aa8                USBD_CtlSendData
+                0x08009ab8       0x1a CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x08009ab8                USBD_CtlSendData
  .text.USBD_CtlContinueSendData
-                0x08009ac2       0x10 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x08009ac2                USBD_CtlContinueSendData
+                0x08009ad2       0x10 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x08009ad2                USBD_CtlContinueSendData
  .text.USBD_CtlPrepareRx
-                0x08009ad2       0x1e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x08009ad2                USBD_CtlPrepareRx
+                0x08009ae2       0x1e CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x08009ae2                USBD_CtlPrepareRx
  .text.USBD_CtlContinueRx
-                0x08009af0       0x10 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x08009af0                USBD_CtlContinueRx
+                0x08009b00       0x10 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x08009b00                USBD_CtlContinueRx
  .text.USBD_CtlSendStatus
-                0x08009b00       0x16 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x08009b00                USBD_CtlSendStatus
+                0x08009b10       0x16 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x08009b10                USBD_CtlSendStatus
  .text.USBD_CtlReceiveStatus
-                0x08009b16       0x16 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
-                0x08009b16                USBD_CtlReceiveStatus
+                0x08009b26       0x16 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+                0x08009b26                USBD_CtlReceiveStatus
  .text.MX_USB_DEVICE_Init
-                0x08009b2c       0x54 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usb_device.c.obj
-                0x08009b2c                MX_USB_DEVICE_Init
+                0x08009b3c       0x54 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usb_device.c.obj
+                0x08009b3c                MX_USB_DEVICE_Init
  .text.CDC_DeInit_FS
-                0x08009b80        0x4 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+                0x08009b90        0x4 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
  .text.CDC_Control_FS
-                0x08009b84        0x4 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+                0x08009b94        0x4 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
  .text.CDC_TransmitCplt_FS
-                0x08009b88        0x4 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+                0x08009b98        0x4 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
  .text.CDC_Receive_FS
-                0x08009b8c       0x20 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+                0x08009b9c       0x20 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
  .text.CDC_Init_FS
-                0x08009bac       0x28 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+                0x08009bbc       0x28 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
  .text.CDC_Transmit_FS
-                0x08009bd4       0x2c CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
-                0x08009bd4                CDC_Transmit_FS
+                0x08009be4       0x2c CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+                0x08009be4                CDC_Transmit_FS
  .text.CDC_printf
-                0x08009c00       0x30 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
-                0x08009c00                CDC_printf
+                0x08009c10       0x30 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+                0x08009c10                CDC_printf
  .text.USBD_FS_DeviceDescriptor
-                0x08009c30        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08009c30                USBD_FS_DeviceDescriptor
+                0x08009c40        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08009c40                USBD_FS_DeviceDescriptor
  .text.USBD_FS_LangIDStrDescriptor
-                0x08009c3c        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08009c3c                USBD_FS_LangIDStrDescriptor
+                0x08009c4c        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08009c4c                USBD_FS_LangIDStrDescriptor
  .text.IntToUnicode
-                0x08009c48       0x46 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
- *fill*         0x08009c8e        0x2 
+                0x08009c58       0x46 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+ *fill*         0x08009c9e        0x2 
  .text.Get_SerialNum
-                0x08009c90       0x38 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08009ca0       0x38 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
  .text.USBD_FS_SerialStrDescriptor
-                0x08009cc8       0x14 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08009cc8                USBD_FS_SerialStrDescriptor
+                0x08009cd8       0x14 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08009cd8                USBD_FS_SerialStrDescriptor
  .text.USBD_FS_ProductStrDescriptor
-                0x08009cdc       0x24 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08009cdc                USBD_FS_ProductStrDescriptor
+                0x08009cec       0x24 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08009cec                USBD_FS_ProductStrDescriptor
  .text.USBD_FS_ManufacturerStrDescriptor
-                0x08009d00       0x1c CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08009d00                USBD_FS_ManufacturerStrDescriptor
+                0x08009d10       0x1c CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08009d10                USBD_FS_ManufacturerStrDescriptor
  .text.USBD_FS_ConfigStrDescriptor
-                0x08009d1c       0x24 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08009d1c                USBD_FS_ConfigStrDescriptor
+                0x08009d2c       0x24 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08009d2c                USBD_FS_ConfigStrDescriptor
  .text.USBD_FS_InterfaceStrDescriptor
-                0x08009d40       0x24 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x08009d40                USBD_FS_InterfaceStrDescriptor
+                0x08009d50       0x24 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x08009d50                USBD_FS_InterfaceStrDescriptor
  .text.HAL_PCD_MspInit
-                0x08009d64       0x84 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009d64                HAL_PCD_MspInit
+                0x08009d74       0x84 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009d74                HAL_PCD_MspInit
  .text.HAL_PCD_SetupStageCallback
-                0x08009de8       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009de8                HAL_PCD_SetupStageCallback
+                0x08009df8       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009df8                HAL_PCD_SetupStageCallback
  .text.HAL_PCD_DataOutStageCallback
-                0x08009df8       0x18 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009df8                HAL_PCD_DataOutStageCallback
+                0x08009e08       0x18 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009e08                HAL_PCD_DataOutStageCallback
  .text.HAL_PCD_DataInStageCallback
-                0x08009e10       0x16 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009e10                HAL_PCD_DataInStageCallback
+                0x08009e20       0x16 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009e20                HAL_PCD_DataInStageCallback
  .text.HAL_PCD_SOFCallback
-                0x08009e26        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009e26                HAL_PCD_SOFCallback
+                0x08009e36        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009e36                HAL_PCD_SOFCallback
  .text.HAL_PCD_ResetCallback
-                0x08009e32       0x2c CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009e32                HAL_PCD_ResetCallback
- *fill*         0x08009e5e        0x2 
+                0x08009e42       0x2c CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009e42                HAL_PCD_ResetCallback
+ *fill*         0x08009e6e        0x2 
  .text.HAL_PCD_SuspendCallback
-                0x08009e60       0x30 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009e60                HAL_PCD_SuspendCallback
+                0x08009e70       0x30 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009e70                HAL_PCD_SuspendCallback
  .text.HAL_PCD_ResumeCallback
-                0x08009e90        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009e90                HAL_PCD_ResumeCallback
+                0x08009ea0        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009ea0                HAL_PCD_ResumeCallback
  .text.HAL_PCD_ISOOUTIncompleteCallback
-                0x08009e9c        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009e9c                HAL_PCD_ISOOUTIncompleteCallback
+                0x08009eac        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009eac                HAL_PCD_ISOOUTIncompleteCallback
  .text.HAL_PCD_ISOINIncompleteCallback
-                0x08009ea8        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009ea8                HAL_PCD_ISOINIncompleteCallback
+                0x08009eb8        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009eb8                HAL_PCD_ISOINIncompleteCallback
  .text.HAL_PCD_ConnectCallback
-                0x08009eb4        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009eb4                HAL_PCD_ConnectCallback
+                0x08009ec4        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009ec4                HAL_PCD_ConnectCallback
  .text.HAL_PCD_DisconnectCallback
-                0x08009ec0        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009ec0                HAL_PCD_DisconnectCallback
+                0x08009ed0        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009ed0                HAL_PCD_DisconnectCallback
  .text.USBD_LL_Init
-                0x08009ecc       0x68 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009ecc                USBD_LL_Init
+                0x08009edc       0x68 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009edc                USBD_LL_Init
  .text.USBD_LL_IsStallEP
-                0x08009f34       0x2e CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009f34                USBD_LL_IsStallEP
+                0x08009f44       0x2e CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009f44                USBD_LL_IsStallEP
  .text.USBD_LL_GetRxDataSize
-                0x08009f62        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009f62                USBD_LL_GetRxDataSize
- *fill*         0x08009f6e        0x2 
+                0x08009f72        0xc CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009f72                USBD_LL_GetRxDataSize
+ *fill*         0x08009f7e        0x2 
  .text.USBD_static_malloc
-                0x08009f70        0x8 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009f70                USBD_static_malloc
+                0x08009f80        0x8 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009f80                USBD_static_malloc
  .text.USBD_static_free
-                0x08009f78        0x2 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009f78                USBD_static_free
+                0x08009f88        0x2 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009f88                USBD_static_free
  .text.USBD_Get_USB_Status
-                0x08009f7a       0x14 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009f7a                USBD_Get_USB_Status
+                0x08009f8a       0x14 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009f8a                USBD_Get_USB_Status
  .text.USBD_LL_Start
-                0x08009f8e       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009f8e                USBD_LL_Start
+                0x08009f9e       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009f9e                USBD_LL_Start
  .text.USBD_LL_OpenEP
-                0x08009f9e       0x16 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009f9e                USBD_LL_OpenEP
+                0x08009fae       0x16 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x08009fae                USBD_LL_OpenEP
  .text.USBD_LL_CloseEP
-                0x08009fb4       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009fb4                USBD_LL_CloseEP
- .text.USBD_LL_StallEP
                 0x08009fc4       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009fc4                USBD_LL_StallEP
- .text.USBD_LL_ClearStallEP
+                0x08009fc4                USBD_LL_CloseEP
+ .text.USBD_LL_StallEP
                 0x08009fd4       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009fd4                USBD_LL_ClearStallEP
- .text.USBD_LL_SetUSBAddress
+                0x08009fd4                USBD_LL_StallEP
+ .text.USBD_LL_ClearStallEP
                 0x08009fe4       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009fe4                USBD_LL_SetUSBAddress
- .text.USBD_LL_Transmit
+                0x08009fe4                USBD_LL_ClearStallEP
+ .text.USBD_LL_SetUSBAddress
                 0x08009ff4       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x08009ff4                USBD_LL_Transmit
- .text.USBD_LL_PrepareReceive
+                0x08009ff4                USBD_LL_SetUSBAddress
+ .text.USBD_LL_Transmit
                 0x0800a004       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
-                0x0800a004                USBD_LL_PrepareReceive
+                0x0800a004                USBD_LL_Transmit
+ .text.USBD_LL_PrepareReceive
+                0x0800a014       0x10 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+                0x0800a014                USBD_LL_PrepareReceive
  .text.arm_sin_f32
-                0x0800a014       0x8c D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_sin_f32.o)
-                0x0800a014                arm_sin_f32
+                0x0800a024       0x8c D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_sin_f32.o)
+                0x0800a024                arm_sin_f32
  .text.arm_cos_f32
-                0x0800a0a0       0x94 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_cos_f32.o)
-                0x0800a0a0                arm_cos_f32
- .text.__errno  0x0800a134        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-errno.o)
-                0x0800a134                __errno
+                0x0800a0b0       0x94 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_cos_f32.o)
+                0x0800a0b0                arm_cos_f32
+ .text.__errno  0x0800a144        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-errno.o)
+                0x0800a144                __errno
  .text.__libc_init_array
-                0x0800a140       0x48 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-init.o)
-                0x0800a140                __libc_init_array
- .text.memset   0x0800a188       0xa4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-memset.o)
-                0x0800a188                memset
- .text.strcpy   0x0800a22c       0xbc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strcpy.o)
-                0x0800a22c                strcpy
+                0x0800a150       0x48 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-init.o)
+                0x0800a150                __libc_init_array
+ .text.memset   0x0800a198       0xa4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-memset.o)
+                0x0800a198                memset
+ .text.strcpy   0x0800a23c       0xbc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strcpy.o)
+                0x0800a23c                strcpy
  .text._strtod_l
-                0x0800a2e8      0xf50 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
-                0x0800a2e8                _strtod_l
- .text.strtof   0x0800b238       0xb8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
-                0x0800b238                strtof
- .text.strtok   0x0800b2f0       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtok.o)
-                0x0800b2f0                strtok
+                0x0800a2f8      0xf50 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
+                0x0800a2f8                _strtod_l
+ .text.strtof   0x0800b248       0xb8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
+                0x0800b248                strtof
+ .text.strtok   0x0800b300       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtok.o)
+                0x0800b300                strtok
  .text.__strtok_r
-                0x0800b300       0x64 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtok_r.o)
-                0x0800b300                __strtok_r
+                0x0800b310       0x64 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtok_r.o)
+                0x0800b310                __strtok_r
  .text.vsnprintf
-                0x0800b364       0x70 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vsnprintf.o)
-                0x0800b364                vsnprintf
+                0x0800b374       0x70 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vsnprintf.o)
+                0x0800b374                vsnprintf
  .text.startup.register_fini
-                0x0800b3d4       0x14 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-__call_atexit.o)
- .text.atexit   0x0800b3e8        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-atexit.o)
-                0x0800b3e8                atexit
+                0x0800b3e4       0x14 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-__call_atexit.o)
+ .text.atexit   0x0800b3f8        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-atexit.o)
+                0x0800b3f8                atexit
  .text.__libc_fini_array
-                0x0800b3f4       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fini.o)
-                0x0800b3f4                __libc_fini_array
- .text.rshift   0x0800b420       0xa4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-gethex.o)
+                0x0800b404       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fini.o)
+                0x0800b404                __libc_fini_array
+ .text.rshift   0x0800b430       0xa4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-gethex.o)
  .text.__gethex
-                0x0800b4c4      0x5d8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-gethex.o)
-                0x0800b4c4                __gethex
- .text.__match  0x0800ba9c       0x38 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-hexnan.o)
-                0x0800ba9c                __match
+                0x0800b4d4      0x5d8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-gethex.o)
+                0x0800b4d4                __gethex
+ .text.__match  0x0800baac       0x38 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-hexnan.o)
+                0x0800baac                __match
  .text.__hexnan
-                0x0800bad4      0x1ac c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-hexnan.o)
-                0x0800bad4                __hexnan
+                0x0800bae4      0x1ac c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-hexnan.o)
+                0x0800bae4                __hexnan
  .text.__locale_mb_cur_max
-                0x0800bc80        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-locale.o)
-                0x0800bc80                __locale_mb_cur_max
+                0x0800bc90        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-locale.o)
+                0x0800bc90                __locale_mb_cur_max
  .text.__retarget_lock_init_recursive
-                0x0800bc8c        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lock.o)
-                0x0800bc8c                __retarget_lock_init_recursive
+                0x0800bc9c        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lock.o)
+                0x0800bc9c                __retarget_lock_init_recursive
  .text.__retarget_lock_close_recursive
-                0x0800bc90        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lock.o)
-                0x0800bc90                __retarget_lock_close_recursive
+                0x0800bca0        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lock.o)
+                0x0800bca0                __retarget_lock_close_recursive
  .text.__retarget_lock_acquire_recursive
-                0x0800bc94        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lock.o)
-                0x0800bc94                __retarget_lock_acquire_recursive
+                0x0800bca4        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lock.o)
+                0x0800bca4                __retarget_lock_acquire_recursive
  .text.__retarget_lock_release_recursive
-                0x0800bc98        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lock.o)
-                0x0800bc98                __retarget_lock_release_recursive
+                0x0800bca8        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lock.o)
+                0x0800bca8                __retarget_lock_release_recursive
  .text.__ascii_mbtowc
-                0x0800bc9c       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mbtowc_r.o)
-                0x0800bc9c                __ascii_mbtowc
- .text._Balloc  0x0800bcc8       0x4c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800bcc8                _Balloc
- .text._Bfree   0x0800bd14       0x14 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800bd14                _Bfree
+                0x0800bcac       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mbtowc_r.o)
+                0x0800bcac                __ascii_mbtowc
+ .text._Balloc  0x0800bcd8       0x4c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800bcd8                _Balloc
+ .text._Bfree   0x0800bd24       0x14 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800bd24                _Bfree
  .text.__multadd
-                0x0800bd28       0xa8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800bd28                __multadd
- .text.__s2b    0x0800bdd0       0xb4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800bdd0                __s2b
+                0x0800bd38       0xa8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800bd38                __multadd
+ .text.__s2b    0x0800bde0       0xb4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800bde0                __s2b
  .text.__hi0bits
-                0x0800be84       0x40 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800be84                __hi0bits
+                0x0800be94       0x40 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800be94                __hi0bits
  .text.__lo0bits
-                0x0800bec4       0x60 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800bec4                __lo0bits
- .text.__i2b    0x0800bf24       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800bf24                __i2b
+                0x0800bed4       0x60 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800bed4                __lo0bits
+ .text.__i2b    0x0800bf34       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800bf34                __i2b
  .text.__multiply
-                0x0800bf80      0x15c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800bf80                __multiply
+                0x0800bf90      0x15c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800bf90                __multiply
  .text.__pow5mult
-                0x0800c0dc       0xc0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c0dc                __pow5mult
+                0x0800c0ec       0xc0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c0ec                __pow5mult
  .text.__lshift
-                0x0800c19c       0xf0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c19c                __lshift
- .text.__mcmp   0x0800c28c       0x44 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c28c                __mcmp
- .text.__mdiff  0x0800c2d0      0x14c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c2d0                __mdiff
- .text.__ulp    0x0800c41c       0x60 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c41c                __ulp
- .text.__b2d    0x0800c47c       0xc0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c47c                __b2d
- .text.__d2b    0x0800c53c       0xd0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c53c                __d2b
- .text.__ratio  0x0800c60c       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c60c                __ratio
+                0x0800c1ac       0xf0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c1ac                __lshift
+ .text.__mcmp   0x0800c29c       0x44 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c29c                __mcmp
+ .text.__mdiff  0x0800c2e0      0x14c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c2e0                __mdiff
+ .text.__ulp    0x0800c42c       0x60 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c42c                __ulp
+ .text.__b2d    0x0800c48c       0xc0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c48c                __b2d
+ .text.__d2b    0x0800c54c       0xd0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c54c                __d2b
+ .text.__ratio  0x0800c61c       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c61c                __ratio
  .text.__copybits
-                0x0800c668       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c668                __copybits
+                0x0800c678       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c678                __copybits
  .text.__any_on
-                0x0800c6c4       0x64 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x0800c6c4                __any_on
- .text.nan      0x0800c728       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-s_nan.o)
-                0x0800c728                nan
- .text.nanf     0x0800c738        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-sf_nan.o)
-                0x0800c738                nanf
- .text.strncmp  0x0800c744       0x80 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strncmp.o)
-                0x0800c744                strncmp
- *fill*         0x0800c7c4        0x4 
+                0x0800c6d4       0x64 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x0800c6d4                __any_on
+ .text.nan      0x0800c738       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-s_nan.o)
+                0x0800c738                nan
+ .text.nanf     0x0800c748        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-sf_nan.o)
+                0x0800c748                nanf
+ .text.strncmp  0x0800c754       0x80 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strncmp.o)
+                0x0800c754                strncmp
+ *fill*         0x0800c7d4        0x4 
  .text._svfprintf_r
-                0x0800c7c8     0x1acc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-svfprintf.o)
-                0x0800c7c8                _svfprintf_r
+                0x0800c7d8     0x1acc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-svfprintf.o)
+                0x0800c7d8                _svfprintf_r
  .text.__ascii_wctomb
-                0x0800e294       0x1c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-wctomb_r.o)
-                0x0800e294                __ascii_wctomb
+                0x0800e2a4       0x1c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-wctomb_r.o)
+                0x0800e2a4                __ascii_wctomb
  .text.__register_exitproc
-                0x0800e2b0       0x8c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-__atexit.o)
-                0x0800e2b0                __register_exitproc
+                0x0800e2c0       0x8c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-__atexit.o)
+                0x0800e2c0                __register_exitproc
  .text.__assert_func
-                0x0800e33c       0x40 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-assert.o)
-                0x0800e33c                __assert_func
+                0x0800e34c       0x40 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-assert.o)
+                0x0800e34c                __assert_func
  .text._calloc_r
-                0x0800e37c       0x78 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-callocr.o)
-                0x0800e37c                _calloc_r
- .text.quorem   0x0800e3f4      0x128 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-dtoa.o)
- *fill*         0x0800e51c        0x4 
- .text._dtoa_r  0x0800e520      0xf3c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-dtoa.o)
-                0x0800e520                _dtoa_r
+                0x0800e38c       0x78 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-callocr.o)
+                0x0800e38c                _calloc_r
+ .text.quorem   0x0800e404      0x128 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-dtoa.o)
+ *fill*         0x0800e52c        0x4 
+ .text._dtoa_r  0x0800e530      0xf3c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-dtoa.o)
+                0x0800e530                _dtoa_r
  .text.fiprintf
-                0x0800f45c       0x28 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fiprintf.o)
-                0x0800f45c                fiprintf
+                0x0800f46c       0x28 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fiprintf.o)
+                0x0800f46c                fiprintf
  .text._malloc_trim_r
-                0x0800f484       0xa0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-freer.o)
-                0x0800f484                _malloc_trim_r
- .text._free_r  0x0800f524      0x20c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-freer.o)
-                0x0800f524                _free_r
+                0x0800f494       0xa0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-freer.o)
+                0x0800f494                _malloc_trim_r
+ .text._free_r  0x0800f534      0x20c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-freer.o)
+                0x0800f534                _free_r
  .text._localeconv_r
-                0x0800f730        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-localeconv.o)
-                0x0800f730                _localeconv_r
+                0x0800f740        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-localeconv.o)
+                0x0800f740                _localeconv_r
  .text._malloc_r
-                0x0800f738      0x560 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mallocr.o)
-                0x0800f738                _malloc_r
+                0x0800f748      0x560 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mallocr.o)
+                0x0800f748                _malloc_r
  .text.__malloc_lock
-                0x0800fc98        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mlock.o)
-                0x0800fc98                __malloc_lock
+                0x0800fca8        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mlock.o)
+                0x0800fca8                __malloc_lock
  .text.__malloc_unlock
-                0x0800fca4        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mlock.o)
-                0x0800fca4                __malloc_unlock
- .text.frexp    0x0800fcb0       0x6c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-s_frexp.o)
-                0x0800fcb0                frexp
- .text._sbrk_r  0x0800fd1c       0x24 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-sbrkr.o)
-                0x0800fd1c                _sbrk_r
- .text.strncpy  0x0800fd40       0x64 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strncpy.o)
-                0x0800fd40                strncpy
+                0x0800fcb4        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mlock.o)
+                0x0800fcb4                __malloc_unlock
+ .text.frexp    0x0800fcc0       0x6c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-s_frexp.o)
+                0x0800fcc0                frexp
+ .text._sbrk_r  0x0800fd2c       0x24 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-sbrkr.o)
+                0x0800fd2c                _sbrk_r
+ .text.strncpy  0x0800fd50       0x64 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strncpy.o)
+                0x0800fd50                strncpy
  .text.__ssprint_r
-                0x0800fda4       0xf8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-svfiprintf.o)
-                0x0800fda4                __ssprint_r
+                0x0800fdb4       0xf8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-svfiprintf.o)
+                0x0800fdb4                __ssprint_r
  .text.__sprint_r.part.0
-                0x0800fe9c       0x78 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
+                0x0800feac       0x78 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
  .text._vfiprintf_r
-                0x0800ff14      0xdfc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
-                0x0800ff14                _vfiprintf_r
+                0x0800ff24      0xdfc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
+                0x0800ff24                _vfiprintf_r
  .text.__sbprintf
-                0x08010d10       0x80 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
+                0x08010d20       0x80 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
  .text.__swsetup_r
-                0x08010d90       0xd4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-wsetup.o)
-                0x08010d90                __swsetup_r
- .text.abort    0x08010e64       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-abort.o)
-                0x08010e64                abort
+                0x08010da0       0xd4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-wsetup.o)
+                0x08010da0                __swsetup_r
+ .text.abort    0x08010e74       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-abort.o)
+                0x08010e74                abort
  .text.__sflush_r
-                0x08010e74      0x130 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fflush.o)
-                0x08010e74                __sflush_r
+                0x08010e84      0x130 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fflush.o)
+                0x08010e84                __sflush_r
  .text._fflush_r
-                0x08010fa4       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fflush.o)
-                0x08010fa4                _fflush_r
+                0x08010fb4       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fflush.o)
+                0x08010fb4                _fflush_r
  .text._cleanup_r
-                0x08011000        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-findfp.o)
-                0x08011000                _cleanup_r
- .text.__sinit  0x0801100c      0x10c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-findfp.o)
-                0x0801100c                __sinit
+                0x08011010        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-findfp.o)
+                0x08011010                _cleanup_r
+ .text.__sinit  0x0801101c      0x10c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-findfp.o)
+                0x0801101c                __sinit
  .text.__sfp_lock_acquire
-                0x08011118        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-findfp.o)
-                0x08011118                __sfp_lock_acquire
+                0x08011128        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-findfp.o)
+                0x08011128                __sfp_lock_acquire
  .text.__sfp_lock_release
-                0x08011124        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-findfp.o)
-                0x08011124                __sfp_lock_release
+                0x08011134        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-findfp.o)
+                0x08011134                __sfp_lock_release
  .text.__fputwc
-                0x08011130       0xa8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fputwc.o)
-                0x08011130                __fputwc
+                0x08011140       0xa8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fputwc.o)
+                0x08011140                __fputwc
  .text._fputwc_r
-                0x080111d8       0x68 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fputwc.o)
-                0x080111d8                _fputwc_r
+                0x080111e8       0x68 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fputwc.o)
+                0x080111e8                _fputwc_r
  .text.__sfvwrite_r
-                0x08011240      0x2f0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fvwrite.o)
-                0x08011240                __sfvwrite_r
+                0x08011250      0x2f0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fvwrite.o)
+                0x08011250                __sfvwrite_r
  .text._fwalk_reent
-                0x08011530       0x48 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fwalk.o)
-                0x08011530                _fwalk_reent
+                0x08011540       0x48 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fwalk.o)
+                0x08011540                _fwalk_reent
  .text.__smakebuf_r
-                0x08011578       0xe0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-makebuf.o)
-                0x08011578                __smakebuf_r
- .text.memmove  0x08011658       0xf8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-memmove.o)
-                0x08011658                memmove
+                0x08011588       0xe0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-makebuf.o)
+                0x08011588                __smakebuf_r
+ .text.memmove  0x08011668       0xf8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-memmove.o)
+                0x08011668                memmove
  .text._realloc_r
-                0x08011750      0x3d8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-reallocr.o)
-                0x08011750                _realloc_r
- .text.raise    0x08011b28       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-signal.o)
-                0x08011b28                raise
- .text._kill_r  0x08011b84       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-signalr.o)
-                0x08011b84                _kill_r
+                0x08011760      0x3d8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-reallocr.o)
+                0x08011760                _realloc_r
+ .text.raise    0x08011b38       0x5c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-signal.o)
+                0x08011b38                raise
+ .text._kill_r  0x08011b94       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-signalr.o)
+                0x08011b94                _kill_r
  .text._getpid_r
-                0x08011bb0        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-signalr.o)
-                0x08011bb0                _getpid_r
- .text.__sread  0x08011bb4       0x24 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-stdio.o)
-                0x08011bb4                __sread
+                0x08011bc0        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-signalr.o)
+                0x08011bc0                _getpid_r
+ .text.__sread  0x08011bc4       0x24 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-stdio.o)
+                0x08011bc4                __sread
  .text.__swrite
-                0x08011bd8       0x40 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-stdio.o)
-                0x08011bd8                __swrite
- .text.__sseek  0x08011c18       0x20 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-stdio.o)
-                0x08011c18                __sseek
+                0x08011be8       0x40 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-stdio.o)
+                0x08011be8                __swrite
+ .text.__sseek  0x08011c28       0x20 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-stdio.o)
+                0x08011c28                __sseek
  .text.__sclose
-                0x08011c38        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-stdio.o)
-                0x08011c38                __sclose
+                0x08011c48        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-stdio.o)
+                0x08011c48                __sclose
  .text.__swbuf_r
-                0x08011c40       0xb0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-wbuf.o)
-                0x08011c40                __swbuf_r
+                0x08011c50       0xb0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-wbuf.o)
+                0x08011c50                __swbuf_r
  .text._wcrtomb_r
-                0x08011cf0       0x3c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-wcrtomb.o)
-                0x08011cf0                _wcrtomb_r
+                0x08011d00       0x3c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-wcrtomb.o)
+                0x08011d00                _wcrtomb_r
  .text._write_r
-                0x08011d2c       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-writer.o)
-                0x08011d2c                _write_r
+                0x08011d3c       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-writer.o)
+                0x08011d3c                _write_r
  .text._close_r
-                0x08011d58       0x24 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-closer.o)
-                0x08011d58                _close_r
+                0x08011d68       0x24 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-closer.o)
+                0x08011d68                _close_r
  .text._fclose_r
-                0x08011d7c       0xcc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fclose.o)
-                0x08011d7c                _fclose_r
+                0x08011d8c       0xcc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fclose.o)
+                0x08011d8c                _fclose_r
  .text._fstat_r
-                0x08011e48       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fstatr.o)
-                0x08011e48                _fstat_r
+                0x08011e58       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-fstatr.o)
+                0x08011e58                _fstat_r
  .text._isatty_r
-                0x08011e74       0x24 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-isattyr.o)
-                0x08011e74                _isatty_r
+                0x08011e84       0x24 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-isattyr.o)
+                0x08011e84                _isatty_r
  .text._lseek_r
-                0x08011e98       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lseekr.o)
-                0x08011e98                _lseek_r
- .text._read_r  0x08011ec4       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-readr.o)
-                0x08011ec4                _read_r
- .text.floorf   0x08011ef0       0x8c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_floor.o)
-                0x08011ef0                floorf
- .text.atan2f   0x08011f7c        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_atan2.o)
-                0x08011f7c                atan2f
- .text.fmodf    0x08011f80       0x48 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_fmod.o)
-                0x08011f80                fmodf
- .text.logf     0x08011fc8       0x60 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
-                0x08011fc8                logf
- .text.sqrtf    0x08012028       0x44 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_sqrt.o)
-                0x08012028                sqrtf
+                0x08011ea8       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lseekr.o)
+                0x08011ea8                _lseek_r
+ .text._read_r  0x08011ed4       0x2c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-readr.o)
+                0x08011ed4                _read_r
+ .text.floorf   0x08011f00       0x8c c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_floor.o)
+                0x08011f00                floorf
+ .text.atan2f   0x08011f8c        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_atan2.o)
+                0x08011f8c                atan2f
+ .text.fmodf    0x08011f90       0x48 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_fmod.o)
+                0x08011f90                fmodf
+ .text.logf     0x08011fd8       0x60 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
+                0x08011fd8                logf
+ .text.sqrtf    0x08012038       0x44 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_sqrt.o)
+                0x08012038                sqrtf
  .text.__ieee754_atan2f
-                0x0801206c      0x150 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_atan2.o)
-                0x0801206c                __ieee754_atan2f
+                0x0801207c      0x150 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_atan2.o)
+                0x0801207c                __ieee754_atan2f
  .text.__ieee754_fmodf
-                0x080121bc      0x120 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_fmod.o)
-                0x080121bc                __ieee754_fmodf
+                0x080121cc      0x120 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_fmod.o)
+                0x080121cc                __ieee754_fmodf
  .text.__ieee754_logf
-                0x080122dc      0x200 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_log.o)
-                0x080122dc                __ieee754_logf
+                0x080122ec      0x200 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_log.o)
+                0x080122ec                __ieee754_logf
  .text.__ieee754_sqrtf
-                0x080124dc        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_sqrt.o)
-                0x080124dc                __ieee754_sqrtf
- .text.atanf    0x080124e4      0x1b4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_atan.o)
-                0x080124e4                atanf
- .text.fabsf    0x08012698       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_fabs.o)
-                0x08012698                fabsf
+                0x080124ec        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_sqrt.o)
+                0x080124ec                __ieee754_sqrtf
+ .text.atanf    0x080124f4      0x1b4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_atan.o)
+                0x080124f4                atanf
+ .text.fabsf    0x080126a8       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_fabs.o)
+                0x080126a8                fabsf
  *(.glue_7)
- .glue_7        0x080126a8        0x0 linker stubs
+ .glue_7        0x080126b8        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x080126a8        0x0 linker stubs
+ .glue_7t       0x080126b8        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x080126a8        0x0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x080126b8        0x0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x080126a8        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x080126a8                _init
- .init          0x080126ac        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x080126b8        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x080126b8                _init
+ .init          0x080126bc        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x080126b4        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x080126b4                _fini
- .fini          0x080126b8        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x080126c0                . = ALIGN (0x4)
-                0x080126c0                _etext = .
+ .fini          0x080126c4        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x080126c4                _fini
+ .fini          0x080126c8        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x080126d0                . = ALIGN (0x4)
+                0x080126d0                _etext = .
 
-.vfp11_veneer   0x080126c0        0x0
- .vfp11_veneer  0x080126c0        0x0 linker stubs
+.vfp11_veneer   0x080126d0        0x0
+ .vfp11_veneer  0x080126d0        0x0 linker stubs
 
-.v4_bx          0x080126c0        0x0
- .v4_bx         0x080126c0        0x0 linker stubs
+.v4_bx          0x080126d0        0x0
+ .v4_bx         0x080126d0        0x0 linker stubs
 
-.iplt           0x080126c0        0x0
- .iplt          0x080126c0        0x0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x080126d0        0x0
+ .iplt          0x080126d0        0x0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x080126c0      0xf64
-                0x080126c0                . = ALIGN (0x4)
+.rodata         0x080126d0      0xf64
+                0x080126d0                . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.main.str1.4
-                0x080126c0       0x4a CMakeFiles/FOCModule.elf.dir/Core/Src/main.c.obj
- *fill*         0x0801270a        0x2 
+                0x080126d0       0x4a CMakeFiles/FOCModule.elf.dir/Core/Src/main.c.obj
+ *fill*         0x0801271a        0x2 
  .rodata.AHBPrescTable
-                0x0801270c       0x10 CMakeFiles/FOCModule.elf.dir/Core/Src/system_stm32f4xx.c.obj
-                0x0801270c                AHBPrescTable
+                0x0801271c       0x10 CMakeFiles/FOCModule.elf.dir/Core/Src/system_stm32f4xx.c.obj
+                0x0801271c                AHBPrescTable
  .rodata.APBPrescTable
-                0x0801271c        0x8 CMakeFiles/FOCModule.elf.dir/Core/Src/system_stm32f4xx.c.obj
-                0x0801271c                APBPrescTable
+                0x0801272c        0x8 CMakeFiles/FOCModule.elf.dir/Core/Src/system_stm32f4xx.c.obj
+                0x0801272c                APBPrescTable
  .rodata.flagBitshiftOffset.0
-                0x08012724        0x8 CMakeFiles/FOCModule.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08012734        0x8 CMakeFiles/FOCModule.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .rodata.FOC_comm_parse_command.str1.4
-                0x0801272c       0x31 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_comm.c.obj
- *fill*         0x0801275d        0x3 
+                0x0801273c       0x31 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_comm.c.obj
+ *fill*         0x0801276d        0x3 
  .rodata.FOC_main_loop.str1.4
-                0x08012760       0x47 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
- *fill*         0x080127a7        0x1 
+                0x08012770       0x47 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
+ *fill*         0x080127b7        0x1 
  .rodata.USBD_FS_ProductStrDescriptor.str1.4
-                0x080127a8       0x16 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
- *fill*         0x080127be        0x2 
+                0x080127b8       0x16 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+ *fill*         0x080127ce        0x2 
  .rodata.USBD_FS_ManufacturerStrDescriptor.str1.4
-                0x080127c0       0x13 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
- *fill*         0x080127d3        0x1 
+                0x080127d0       0x13 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+ *fill*         0x080127e3        0x1 
  .rodata.USBD_FS_ConfigStrDescriptor.str1.4
-                0x080127d4        0xb CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
- *fill*         0x080127df        0x1 
+                0x080127e4        0xb CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+ *fill*         0x080127ef        0x1 
  .rodata.USBD_FS_InterfaceStrDescriptor.str1.4
-                0x080127e0        0xe CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
- *fill*         0x080127ee        0x2 
+                0x080127f0        0xe CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+ *fill*         0x080127fe        0x2 
  .rodata.sinTable_f32
-                0x080127f0      0x804 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_common_tables.o)
-                0x080127f0                sinTable_f32
+                0x08012800      0x804 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_common_tables.o)
+                0x08012800                sinTable_f32
  .rodata._global_impure_ptr
-                0x08012ff4        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-impure.o)
-                0x08012ff4                _global_impure_ptr
+                0x08013004        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-impure.o)
+                0x08013004                _global_impure_ptr
  .rodata._strtod_l.str1.4
-                0x08012ff8        0xf c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
+                0x08013008        0xf c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
                                  0x11 (size before relaxing)
- *fill*         0x08013007        0x1 
- .rodata.fpi.1  0x08013008       0x14 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
+ *fill*         0x08013017        0x1 
+ .rodata.fpi.1  0x08013018       0x14 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
  .rodata.fpinan.0
-                0x0801301c       0x14 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
+                0x0801302c       0x14 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
  .rodata.tinytens
-                0x08013030       0x28 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
+                0x08013040       0x28 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-strtod.o)
  .rodata.__gethex.str1.4
-                0x08013058       0x9a c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-gethex.o)
- *fill*         0x080130f2        0x2 
+                0x08013068       0x9a c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-gethex.o)
+ *fill*         0x08013102        0x2 
  .rodata.__hexdig
-                0x080130f4      0x100 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-gethex.o)
-                0x080130f4                __hexdig
+                0x08013104      0x100 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-gdtoa-gethex.o)
+                0x08013104                __hexdig
  .rodata.str1.4
-                0x080131f4        0x2 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lnumeric.o)
+                0x08013204        0x2 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lnumeric.o)
                                   0x5 (size before relaxing)
- *fill*         0x080131f6        0x2 
+ *fill*         0x08013206        0x2 
  .rodata._C_numeric_locale
-                0x080131f8        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lnumeric.o)
-                0x080131f8                _C_numeric_locale
+                0x08013208        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-lnumeric.o)
+                0x08013208                _C_numeric_locale
  .rodata._setlocale_r.str1.4
-                0x08013204        0xa c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-locale.o)
+                0x08013214        0xa c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-locale.o)
                                   0xd (size before relaxing)
  .rodata.str1.4
-                0x0801320e        0x2 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-locale.o)
- *fill*         0x0801320e        0x2 
+                0x0801321e        0x2 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-locale.o)
+ *fill*         0x0801321e        0x2 
  .rodata.__multadd.str1.4
-                0x08013210       0x7f c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x08013220       0x7f c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
                                  0x93 (size before relaxing)
- *fill*         0x0801328f        0x1 
+ *fill*         0x0801329f        0x1 
  .rodata.__mprec_bigtens
-                0x08013290       0x28 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x08013290                __mprec_bigtens
+                0x080132a0       0x28 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x080132a0                __mprec_bigtens
  .rodata.__mprec_tens
-                0x080132b8       0xc8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
-                0x080132b8                __mprec_tens
- .rodata.p05.0  0x08013380        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x080132c8       0xc8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
+                0x080132c8                __mprec_tens
+ .rodata.p05.0  0x08013390        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-mprec.o)
  .rodata._svfprintf_r.str1.4
-                0x0801338c       0x42 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-svfprintf.o)
- *fill*         0x080133ce        0x2 
+                0x0801339c       0x42 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-svfprintf.o)
+ *fill*         0x080133de        0x2 
  .rodata.blanks.1
-                0x080133d0       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-svfprintf.o)
- .rodata.zeroes.0
                 0x080133e0       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-svfprintf.o)
+ .rodata.zeroes.0
+                0x080133f0       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-svfprintf.o)
  .rodata.__assert_func.str1.4
-                0x080133f0       0x3f c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-assert.o)
+                0x08013400       0x3f c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-assert.o)
                                  0x43 (size before relaxing)
- *fill*         0x0801342f        0x1 
+ *fill*         0x0801343f        0x1 
  .rodata._ctype_
-                0x08013430      0x101 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-ctype_.o)
-                0x08013430                _ctype_
- *fill*         0x08013531        0x3 
+                0x08013440      0x101 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-ctype_.o)
+                0x08013440                _ctype_
+ *fill*         0x08013541        0x3 
  .rodata._dtoa_r.str1.4
-                0x08013534       0x8e c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-dtoa.o)
+                0x08013544       0x8e c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-dtoa.o)
                                  0xa6 (size before relaxing)
  .rodata._vfiprintf_r.str1.4
-                0x080135c2       0x2f c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
- *fill*         0x080135c2        0x2 
+                0x080135d2       0x2f c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
+ *fill*         0x080135d2        0x2 
  .rodata.blanks.1
-                0x080135c4       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
- .rodata.zeroes.0
                 0x080135d4       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
+ .rodata.zeroes.0
+                0x080135e4       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-vfiprintf.o)
  .rodata.logf.str1.4
-                0x080135e4        0x1 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
+                0x080135f4        0x1 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
  .rodata.CSWTCH.8
-                0x080135e4        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_atan2.o)
+                0x080135f4        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_atan2.o)
  .rodata.CSWTCH.9
-                0x080135f0        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_atan2.o)
- .rodata.Zero   0x080135fc        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_fmod.o)
+                0x08013600        0xc c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_atan2.o)
+ .rodata.Zero   0x0801360c        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_fmod.o)
  .rodata.atanhi
-                0x08013604       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_atan.o)
- .rodata.atanlo
                 0x08013614       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_atan.o)
-                0x08013624                . = ALIGN (0x4)
+ .rodata.atanlo
+                0x08013624       0x10 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_atan.o)
+                0x08013634                . = ALIGN (0x4)
 
-.ARM.extab      0x08013624        0x0
-                0x08013624                . = ALIGN (0x4)
+.ARM.extab      0x08013634        0x0
+                0x08013634                . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08013624                . = ALIGN (0x4)
+                0x08013634                . = ALIGN (0x4)
 
-.ARM            0x08013624        0x8
-                0x08013624                . = ALIGN (0x4)
-                0x08013624                __exidx_start = .
+.ARM            0x08013634        0x8
+                0x08013634                . = ALIGN (0x4)
+                0x08013634                __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x08013624        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x0801362c                __exidx_end = .
-                0x0801362c                . = ALIGN (0x4)
+ .ARM.exidx     0x08013634        0x8 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x0801363c                __exidx_end = .
+                0x0801363c                . = ALIGN (0x4)
 
-.rel.dyn        0x0801362c        0x0
- .rel.iplt      0x0801362c        0x0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x0801363c        0x0
+ .rel.iplt      0x0801363c        0x0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.preinit_array  0x0801362c        0x0
-                0x0801362c                . = ALIGN (0x4)
-                0x0801362c                PROVIDE (__preinit_array_start = .)
+.preinit_array  0x0801363c        0x0
+                0x0801363c                . = ALIGN (0x4)
+                0x0801363c                PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x0801362c                PROVIDE (__preinit_array_end = .)
-                0x0801362c                . = ALIGN (0x4)
+                0x0801363c                PROVIDE (__preinit_array_end = .)
+                0x0801363c                . = ALIGN (0x4)
 
-.init_array     0x0801362c        0x8
-                0x0801362c                . = ALIGN (0x4)
-                0x0801362c                PROVIDE (__init_array_start = .)
+.init_array     0x0801363c        0x8
+                0x0801363c                . = ALIGN (0x4)
+                0x0801363c                PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  .init_array.00000
-                0x0801362c        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-__call_atexit.o)
+                0x0801363c        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-__call_atexit.o)
  *(.init_array*)
- .init_array    0x08013630        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x08013634                PROVIDE (__init_array_end = .)
-                0x08013634                . = ALIGN (0x4)
+ .init_array    0x08013640        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x08013644                PROVIDE (__init_array_end = .)
+                0x08013644                . = ALIGN (0x4)
 
-.fini_array     0x08013634        0x4
-                0x08013634                . = ALIGN (0x4)
-                0x08013634                PROVIDE (__fini_array_start = .)
+.fini_array     0x08013644        0x4
+                0x08013644                . = ALIGN (0x4)
+                0x08013644                PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08013634        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x08013638                PROVIDE (__fini_array_end = .)
-                0x08013638                . = ALIGN (0x4)
-                0x08013638                _sidata = LOADADDR (.data)
+ .fini_array    0x08013644        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x08013648                PROVIDE (__fini_array_end = .)
+                0x08013648                . = ALIGN (0x4)
+                0x08013648                _sidata = LOADADDR (.data)
 
-.data           0x20000000      0xc0c load address 0x08013638
+.data           0x20000000      0xc0c load address 0x08013648
                 0x20000000                . = ALIGN (0x4)
                 0x20000000                _sdata = .
  *(.data)
@@ -4064,113 +4064,115 @@ LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1
  .data.FOC_mechanical_angle_offset
                 0x20000064        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
                 0x20000064                FOC_mechanical_angle_offset
- .data.FOC_pole_pairs
+ .data.FOC_mechanical_angle_zero
                 0x20000068        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x20000068                FOC_pole_pairs
- .data.FOC_pwm_max
+                0x20000068                FOC_mechanical_angle_zero
+ .data.FOC_pole_pairs
                 0x2000006c        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x2000006c                FOC_pwm_max
- .data.FOC_sample_direction
+                0x2000006c                FOC_pole_pairs
+ .data.FOC_pwm_max
                 0x20000070        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x20000070                FOC_sample_direction
- .data.FOC_sample_duty_cycle
+                0x20000070                FOC_pwm_max
+ .data.FOC_sample_direction
                 0x20000074        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x20000074                FOC_sample_duty_cycle
- .data.FOC_sample_max
+                0x20000074                FOC_sample_direction
+ .data.FOC_sample_duty_cycle
                 0x20000078        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x20000078                FOC_sample_max
- .data.FOC_sample_mid
+                0x20000078                FOC_sample_duty_cycle
+ .data.FOC_sample_max
                 0x2000007c        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x2000007c                FOC_sample_mid
+                0x2000007c                FOC_sample_max
+ .data.FOC_sample_mid
+                0x20000080        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+                0x20000080                FOC_sample_mid
  .data.FOC_sample_offset
-                0x20000080        0xc CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x20000080                FOC_sample_offset
+                0x20000084        0xc CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+                0x20000084                FOC_sample_offset
  .data.FOC_sample_ref_voltage
-                0x2000008c        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x2000008c                FOC_sample_ref_voltage
- .data.FOC_shunt_resistance
                 0x20000090        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x20000090                FOC_shunt_resistance
- .data.FOC_supply_voltage
+                0x20000090                FOC_sample_ref_voltage
+ .data.FOC_shunt_resistance
                 0x20000094        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x20000094                FOC_supply_voltage
- .data.FOC_target_current_lower_limit
+                0x20000094                FOC_shunt_resistance
+ .data.FOC_supply_voltage
                 0x20000098        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x20000098                FOC_target_current_lower_limit
- .data.FOC_target_current_upper_limit
+                0x20000098                FOC_supply_voltage
+ .data.FOC_target_current_lower_limit
                 0x2000009c        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x2000009c                FOC_target_current_upper_limit
- .data.FOC_target_velocity_lower_limit
+                0x2000009c                FOC_target_current_lower_limit
+ .data.FOC_target_current_upper_limit
                 0x200000a0        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000a0                FOC_target_velocity_lower_limit
- .data.FOC_target_velocity_upper_limit
+                0x200000a0                FOC_target_current_upper_limit
+ .data.FOC_target_velocity_lower_limit
                 0x200000a4        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000a4                FOC_target_velocity_upper_limit
- .data.FOC_target_voltage_lower_limit
+                0x200000a4                FOC_target_velocity_lower_limit
+ .data.FOC_target_velocity_upper_limit
                 0x200000a8        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000a8                FOC_target_voltage_lower_limit
- .data.FOC_target_voltage_upper_limit
+                0x200000a8                FOC_target_velocity_upper_limit
+ .data.FOC_target_voltage_lower_limit
                 0x200000ac        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000ac                FOC_target_voltage_upper_limit
- .data.FOC_temp_B
+                0x200000ac                FOC_target_voltage_lower_limit
+ .data.FOC_target_voltage_upper_limit
                 0x200000b0        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000b0                FOC_temp_B
- .data.FOC_temp_R2
+                0x200000b0                FOC_target_voltage_upper_limit
+ .data.FOC_temp_B
                 0x200000b4        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000b4                FOC_temp_R2
- .data.FOC_temp_T2
+                0x200000b4                FOC_temp_B
+ .data.FOC_temp_R2
                 0x200000b8        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000b8                FOC_temp_T2
- .data.FOC_temp_sample_max
+                0x200000b8                FOC_temp_R2
+ .data.FOC_temp_T2
                 0x200000bc        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000bc                FOC_temp_sample_max
- .data.FOC_temp_upper_R
+                0x200000bc                FOC_temp_T2
+ .data.FOC_temp_sample_max
                 0x200000c0        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000c0                FOC_temp_upper_R
+                0x200000c0                FOC_temp_sample_max
+ .data.FOC_temp_upper_R
+                0x200000c4        0x4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+                0x200000c4                FOC_temp_upper_R
  .data.lpf_velocity
-                0x200000c4        0x8 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000c4                lpf_velocity
+                0x200000c8        0x8 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+                0x200000c8                lpf_velocity
  .data.pid_current_d
-                0x200000cc       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000cc                pid_current_d
+                0x200000d0       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+                0x200000d0                pid_current_d
  .data.pid_current_q
-                0x200000f4       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x200000f4                pid_current_q
+                0x200000f8       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+                0x200000f8                pid_current_q
  .data.pid_position
-                0x2000011c       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x2000011c                pid_position
+                0x20000120       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+                0x20000120                pid_position
  .data.pid_velocity
-                0x20000144       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                0x20000144                pid_velocity
+                0x20000148       0x28 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+                0x20000148                pid_velocity
  .data.USBD_CDC
-                0x2000016c       0x38 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
-                0x2000016c                USBD_CDC
+                0x20000170       0x38 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+                0x20000170                USBD_CDC
  .data.USBD_CDC_CfgDesc
-                0x200001a4       0x43 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
- *fill*         0x200001e7        0x1 
+                0x200001a8       0x43 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+ *fill*         0x200001eb        0x1 
  .data.USBD_CDC_DeviceQualifierDesc
-                0x200001e8        0xa CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
- *fill*         0x200001f2        0x2 
+                0x200001ec        0xa CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+ *fill*         0x200001f6        0x2 
  .data.USBD_Interface_fops_FS
-                0x200001f4       0x14 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
-                0x200001f4                USBD_Interface_fops_FS
- .data.FS_Desc  0x20000208       0x1c CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x20000208                FS_Desc
+                0x200001f8       0x14 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+                0x200001f8                USBD_Interface_fops_FS
+ .data.FS_Desc  0x2000020c       0x1c CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x2000020c                FS_Desc
  .data.USBD_FS_DeviceDesc
-                0x20000224       0x12 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x20000224                USBD_FS_DeviceDesc
- *fill*         0x20000236        0x2 
+                0x20000228       0x12 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x20000228                USBD_FS_DeviceDesc
+ *fill*         0x2000023a        0x2 
  .data.USBD_LangIDDesc
-                0x20000238        0x4 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x20000238                USBD_LangIDDesc
+                0x2000023c        0x4 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x2000023c                USBD_LangIDDesc
  .data.USBD_StringSerial
-                0x2000023c       0x1a CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
-                0x2000023c                USBD_StringSerial
- *fill*         0x20000256        0x2 
+                0x20000240       0x1a CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+                0x20000240                USBD_StringSerial
+ *fill*         0x2000025a        0x2 
  .data._impure_ptr
-                0x20000258        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-impure.o)
-                0x20000258                _impure_ptr
- *fill*         0x2000025c        0x4 
+                0x2000025c        0x4 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-impure.o)
+                0x2000025c                _impure_ptr
  .data.impure_data
                 0x20000260      0x428 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(lib_a-impure.o)
  .data.__atexit_recursive_mutex
@@ -4195,12 +4197,12 @@ LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1
  *(.RamFunc*)
                 0x20000c0c                . = ALIGN (0x4)
                 0x20000c0c                _edata = .
-                0x08014244                _siccmram = LOADADDR (.ccmram)
+                0x08014254                _siccmram = LOADADDR (.ccmram)
 
-.igot.plt       0x20000c0c        0x0 load address 0x08014244
+.igot.plt       0x20000c0c        0x0 load address 0x08014254
  .igot.plt      0x20000c0c        0x0 c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.ccmram         0x10000000        0x0 load address 0x08014244
+.ccmram         0x10000000        0x0 load address 0x08014254
                 0x10000000                . = ALIGN (0x4)
                 0x10000000                _sccmram = .
  *(.ccmram)
@@ -4713,7 +4715,7 @@ LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1
 LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
 LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a
 
-.debug_info     0x00000000    0x35a34
+.debug_info     0x00000000    0x35a5a
  .debug_info    0x00000000      0xf8e CMakeFiles/FOCModule.elf.dir/Core/Src/adc.c.obj
  .debug_info    0x00000f8e      0xb66 CMakeFiles/FOCModule.elf.dir/Core/Src/can.c.obj
  .debug_info    0x00001af4      0x996 CMakeFiles/FOCModule.elf.dir/Core/Src/dac.c.obj
@@ -4752,24 +4754,24 @@ LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1
  .debug_info    0x00023de9      0x244 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_PID.c.obj
  .debug_info    0x0002402d      0x88d CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_PWM.c.obj
  .debug_info    0x000248ba     0x14b7 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_comm.c.obj
- .debug_info    0x00025d71      0xaf3 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
- .debug_info    0x00026864      0xc02 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
- .debug_info    0x00027466      0x254 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
- .debug_info    0x000276ba      0x67c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_scope.c.obj
- .debug_info    0x00027d36      0x661 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
- .debug_info    0x00028397      0x9ef CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_status.c.obj
- .debug_info    0x00028d86      0x889 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
- .debug_info    0x0002960f     0x16da CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
- .debug_info    0x0002ace9     0x1223 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
- .debug_info    0x0002bf0c     0x13f9 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
- .debug_info    0x0002d305      0x8ca CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
- .debug_info    0x0002dbcf      0x79f CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usb_device.c.obj
- .debug_info    0x0002e36e      0xafb CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
- .debug_info    0x0002ee69      0x5ff CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
- .debug_info    0x0002f468     0x1f24 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
- .debug_info    0x0003138c     0x1612 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_sin_f32.o)
- .debug_info    0x0003299e     0x1612 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_cos_f32.o)
- .debug_info    0x00033fb0     0x1a84 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_common_tables.o)
+ .debug_info    0x00025d71      0xaff CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
+ .debug_info    0x00026870      0xc02 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
+ .debug_info    0x00027472      0x254 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
+ .debug_info    0x000276c6      0x67c CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_scope.c.obj
+ .debug_info    0x00027d42      0x67b CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+ .debug_info    0x000283bd      0x9ef CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_status.c.obj
+ .debug_info    0x00028dac      0x889 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
+ .debug_info    0x00029635     0x16da CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+ .debug_info    0x0002ad0f     0x1223 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_info    0x0002bf32     0x13f9 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ .debug_info    0x0002d32b      0x8ca CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+ .debug_info    0x0002dbf5      0x79f CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usb_device.c.obj
+ .debug_info    0x0002e394      0xafb CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+ .debug_info    0x0002ee8f      0x5ff CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .debug_info    0x0002f48e     0x1f24 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_info    0x000313b2     0x1612 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_sin_f32.o)
+ .debug_info    0x000329c4     0x1612 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_cos_f32.o)
+ .debug_info    0x00033fd6     0x1a84 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_common_tables.o)
 
 .debug_abbrev   0x00000000     0x6f31
  .debug_abbrev  0x00000000      0x1f5 CMakeFiles/FOCModule.elf.dir/Core/Src/adc.c.obj
@@ -5105,7 +5107,7 @@ LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1
  .debug_line    0x00026162      0x2d3 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_cos_f32.o)
  .debug_line    0x00026435      0x243 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_common_tables.o)
 
-.debug_str      0x00000000     0xa2ff
+.debug_str      0x00000000     0xa319
  .debug_str     0x00000000      0xd99 CMakeFiles/FOCModule.elf.dir/Core/Src/adc.c.obj
                                 0xe75 (size before relaxing)
  .debug_str     0x00000d99      0x29d CMakeFiles/FOCModule.elf.dir/Core/Src/can.c.obj
@@ -5182,41 +5184,41 @@ LOAD c:/tools/gcc-arm-none-eabi-10.3-2021.07/bin/../lib/gcc/arm-none-eabi/10.3.1
                                 0x7c1 (size before relaxing)
  .debug_str     0x00007c8c      0x2e4 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_comm.c.obj
                                 0xed9 (size before relaxing)
- .debug_str     0x00007f70      0x305 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
-                                0x6cf (size before relaxing)
- .debug_str     0x00008275      0x111 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
+ .debug_str     0x00007f70      0x31f CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_core.c.obj
+                                0x6e9 (size before relaxing)
+ .debug_str     0x0000828f      0x111 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_current_sense.c.obj
                                 0xa9f (size before relaxing)
- .debug_str     0x00008386      0x140 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
+ .debug_str     0x000083a0      0x140 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_encoder.c.obj
                                 0x3c3 (size before relaxing)
- .debug_str     0x000084c6       0x6e CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_scope.c.obj
+ .debug_str     0x000084e0       0x6e CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_scope.c.obj
                                 0x618 (size before relaxing)
- .debug_str     0x00008534       0xac CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
-                                0x602 (size before relaxing)
- .debug_str     0x000085e0       0x52 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_status.c.obj
+ .debug_str     0x0000854e       0xac CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_setting.c.obj
+                                0x61c (size before relaxing)
+ .debug_str     0x000085fa       0x52 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_status.c.obj
                                 0x975 (size before relaxing)
- .debug_str     0x00008632       0x56 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
+ .debug_str     0x0000864c       0x56 CMakeFiles/FOCModule.elf.dir/FOC/Src/FOC_utility.c.obj
                                 0x7e8 (size before relaxing)
- .debug_str     0x00008688      0x72b CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
+ .debug_str     0x000086a2      0x72b CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c.obj
                                 0xdc6 (size before relaxing)
- .debug_str     0x00008db3      0x388 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
+ .debug_str     0x00008dcd      0x388 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c.obj
                                 0xa2a (size before relaxing)
- .debug_str     0x0000913b      0x15f CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
+ .debug_str     0x00009155      0x15f CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c.obj
                                 0x855 (size before relaxing)
- .debug_str     0x0000929a       0x77 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
+ .debug_str     0x000092b4       0x77 CMakeFiles/FOCModule.elf.dir/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c.obj
                                 0x72a (size before relaxing)
- .debug_str     0x00009311       0x71 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usb_device.c.obj
+ .debug_str     0x0000932b       0x71 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usb_device.c.obj
                                 0x705 (size before relaxing)
- .debug_str     0x00009382      0x102 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
+ .debug_str     0x0000939c      0x102 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_cdc_if.c.obj
                                 0x857 (size before relaxing)
- .debug_str     0x00009484      0x196 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
+ .debug_str     0x0000949e      0x196 CMakeFiles/FOCModule.elf.dir/USB_DEVICE/App/usbd_desc.c.obj
                                 0x4b1 (size before relaxing)
- .debug_str     0x0000961a       0x8e CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
+ .debug_str     0x00009634       0x8e CMakeFiles/FOCModule.elf.dir/USB_DEVICE/Target/usbd_conf.c.obj
                                0x15df (size before relaxing)
- .debug_str     0x000096a8      0xbf5 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_sin_f32.o)
+ .debug_str     0x000096c2      0xbf5 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_sin_f32.o)
                                 0xd42 (size before relaxing)
- .debug_str     0x0000a29d       0x34 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_cos_f32.o)
+ .debug_str     0x0000a2b7       0x34 D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_cos_f32.o)
                                 0xd42 (size before relaxing)
- .debug_str     0x0000a2d1       0x2e D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_common_tables.o)
+ .debug_str     0x0000a2eb       0x2e D:\Projects\FOCModule\Firmware\FOCModule\Middlewares\ST\ARM\DSP\Lib\libarm_cortexM4lf_math.a(arm_common_tables.o)
                                 0xd1d (size before relaxing)
 
 .comment        0x00000000       0xbe

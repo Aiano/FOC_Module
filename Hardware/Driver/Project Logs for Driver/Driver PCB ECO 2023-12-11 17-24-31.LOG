@@ -1,0 +1,42 @@
+Removed Member From Class: ClassName=Power Member=Q4
+Removed Member From Class: ClassName=Power Member=R23
+Removed Member From Class: ClassName=Power Member=R24
+Change Component Comment : Designator=R6 Old Comment=105k New Comment=100k
+Change Component Comment : Designator=R5 Old Comment=511k New Comment=523k
+Added Member To Class: ClassName=Power Member=Component C2 10uF/100V
+Added Member To Class: ClassName=Power Member=Component C4 10uF/100V
+Added Member To Class: ClassName=Power Member=Component C6 10uF/100V
+Added Member To Class: ClassName=Power Member=Component C8 10uF/100V
+Added Member To Class: ClassName=Power Member=Component C10 10uF/100V
+Added Member To Class: ClassName=Power Member=Component C12 10uF/100V
+Added Member To Class: ClassName=Power Member=Component C14 10uF/100V
+Added Member To Class: ClassName=Power Member=Component C17 22uF/10V
+Added Member To Class: ClassName=Power Member=Component C21 10uF/16V
+Added Member To Class: ClassName=Power Member=Component C22 1uF/10V
+Added Member To Class: ClassName=Power Member=Component C23 100nF/50V
+Added Member To Class: ClassName=Power Member=Component Q1 CJAC70P06
+Added Member To Class: ClassName=Driver Member=Component Q3 CJAC110SN10A
+Added Member To Class: ClassName=Driver Member=Component Q5 CJAC110SN10A
+Added Member To Class: ClassName=Driver Member=Component Q7 CJAC110SN10A
+Added Member To Class: ClassName=Power Member=Component R2 150k
+Added Member To Class: ClassName=Power Member=Component R3 300k
+Added Member To Class: ClassName=Power Member=Component R4 100k
+Added Member To Class: ClassName=Power Member=Component R5 523k
+Added Member To Class: ClassName=Power Member=Component R8 120k
+Added Member To Class: ClassName=Power Member=Component R9 10k
+Added Member To Class: ClassName=Power Member=Component R12 150k
+Added Member To Class: ClassName=Power Member=Component R13 10k
+Added Member To Class: ClassName=Driver Member=Component R14 4.7R
+Added Member To Class: ClassName=Driver Member=Component R15 4.7R
+Added Member To Class: ClassName=Driver Member=Component R16 4.7R
+Added Member To Class: ClassName=Driver Member=Component R17 4.7R
+Added Member To Class: ClassName=Driver Member=Component R18 4.7R
+Added Member To Class: ClassName=Driver Member=Component R19 4.7R
+Added Member To Class: ClassName=Driver Member=Component R20 5m
+Added Member To Class: ClassName=Driver Member=Component R21 5m
+Added Member To Class: ClassName=Driver Member=Component R22 5m
+Added Member To Class: ClassName=Power Member=Component U1 TPS82130SILT
+Added Member To Class: ClassName=Power Member=Component U2 LV2862XLVDDCR
+Added Member To Class: ClassName=Power Member=Component U4 LM321MFX
+Added Member To Class: ClassName=Driver Member=Component U6 INA181A1IDBVR
+Added Member To Class: ClassName=Driver Member=Component U8 INA181A1IDBVR

@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=C24 Old Footprint=C 0402_L New Footprint=Capacitor_0402_SMD
+Change Component Footprint: Designator=C25 Old Footprint=C 0402_L New Footprint=Capacitor_0402_SMD
+Change Component Footprint: Designator=R8 Old Footprint=R 0402_L New Footprint=Resistor_0402_SMD
+Change Component Footprint: Designator=R9 Old Footprint=R 0402_L New Footprint=Resistor_0402_SMD
